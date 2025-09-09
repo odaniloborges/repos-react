@@ -1,0 +1,35 @@
+.list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.listItem {
+    list-style: none;
+    padding: 12px 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.listItem:hover {
+    background-color: #f5f5f5;
+}
+
+.itemName {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.itemLanguage {
+    font-size: 12px;
+    color: #586069;
+}
+
+.itemLink {
+    display: block;
+    color: var(--corPrincipal);
+    text-align: center;
+    text-decoration: none;
+}
+
+.itemLink:hover {
+    text-decoration: underline;
+}
